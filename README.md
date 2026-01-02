@@ -19,6 +19,6 @@ I work with data to analyze trends, build dashboards, and generate business insi
 - 🏦 Bank Loan Data Analysis(Excel)
 
 ## 🎯 Role Focus
-Data Analyst | Business Analyst| Report analyst 
+Data Analyst | MIS Analyst| Report analyst 
 
 📫 Contact: **sonalirajgure.5@gmail.com**
